@@ -1,6 +1,6 @@
 # hishaku リポジトリ規約
 
-hishaku は agent のセッションを 4 桁の番号で預かり、動かす機械へ注ぐ。`worker/` が正本を持つ Manager（Cloudflare Worker、pnpm workspace）、`cmd/hs` と `internal/` が貸し出しと記録の出し入れを行う Go の CLI `hs`、`api/openapi.yaml` が Manager の API の定義（OpenAPI 3.1）。設計は issue #1、層と API の概要は README にある。Access のアプリと service token は `ochanuco/chabatake` が持ち、R2 バケット・独自ドメインはこの repo の `worker/wrangler.jsonc` が持つ。
+hishaku は agent のセッションを 4 桁の番号で預かり、動かす機械へ注ぐ。`worker/` が正本を持つ Manager（Cloudflare Worker、pnpm workspace）、`cmd/hs` と `internal/` が貸し出しと記録の出し入れをする Go の CLI `hs`、`api/openapi.yaml` が Manager の API の定義（OpenAPI 3.1）。設計は issue #1、層と API の概要は README にある。Access のアプリと service token は `ochanuco/chabatake` が持ち、R2 バケット・独自ドメインはこの repo の `worker/wrangler.jsonc` が持つ。
 
 ## コマンド
 

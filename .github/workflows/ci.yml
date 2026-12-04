@@ -23,3 +23,12 @@ jobs:
         pnpm run lint
         pnpm test
         pnpm run build
+
+  docs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: ochanuco/.github/actions/docs-lint@20e44d99884ce3131f8c6bb8456a598573d304e8 # v1.10.0
