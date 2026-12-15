@@ -16,7 +16,7 @@ concurrency:
 jobs:
   # postinstall の `wrangler types` が worker-configuration.d.ts を生成する（gitignore 済み）
   ci:
-    uses: ochanuco/.github/.github/workflows/pnpm.yml@336944e6c5548c749312671795a28803c5d975da # v1.6.0
+    uses: ochanuco/.github/.github/workflows/pnpm.yml@76e5200368f56848e54dd7b7f37f23b092f8dd4b # v1.11.0
     with:
       run: |
         pnpm run typecheck
@@ -31,4 +31,4 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           persist-credentials: false
-      - uses: ochanuco/.github/actions/docs-lint@20e44d99884ce3131f8c6bb8456a598573d304e8 # v1.10.0
+      - uses: ochanuco/.github/actions/docs-lint@76e5200368f56848e54dd7b7f37f23b092f8dd4b # v1.11.0
